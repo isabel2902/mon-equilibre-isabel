@@ -1,0 +1,1 @@
+{"name": "Mon équilibre – Isabel", "short_name": "Mon équilibre", "start_url": "./index.html", "scope": "./", "display": "standalone", "background_color": "#f4eadb", "theme_color": "#69383f", "icons": [{"src": "icone-192.png", "sizes": "192x192", "type": "image/png"}, {"src": "icone-512.png", "sizes": "512x512", "type": "image/png"}]}
